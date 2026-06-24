@@ -13,7 +13,8 @@ let package = Package(
   targets: [
     .target(
       name: "DifferenceKit",
-      path: "Sources"
+      path: "Sources",
+      exclude: ["Info.plist"]
     ),
     .testTarget(
       name: "DifferenceKitTests",
