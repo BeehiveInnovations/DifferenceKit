@@ -33,3 +33,6 @@ Pods
 ## Swift Package build
 .build
 /.DerivedData
+.last_build_hash
+archives
+DifferenceKit.xcframework
