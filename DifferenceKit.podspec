@@ -15,10 +15,10 @@ Pod::Spec.new do |spec|
   spec.default_subspecs = 'Core', 'UIKitExtension'
   spec.swift_versions = ['4.2', '5.0']
 
-  spec.ios.deployment_target = '9.0'
-  spec.tvos.deployment_target = '9.0'
-  spec.osx.deployment_target = '10.9'
-  spec.watchos.deployment_target = '2.0'
+  spec.ios.deployment_target = '15.0'
+  spec.tvos.deployment_target = '15.0'
+  spec.osx.deployment_target = '12.0'
+  spec.watchos.deployment_target = '9.0'
 
   spec.subspec 'Core' do |subspec|
     subspec.source_files = 'Sources/*.swift'

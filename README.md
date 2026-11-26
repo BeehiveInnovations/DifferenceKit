@@ -283,10 +283,10 @@ Use `Foundation.UUID` as an element of collections.
 ## Requirements
 
 - Swift 4.2+
-- iOS 9.0+
-- tvOS 9.0+
-- OS X 10.9+
-- watchOS 2.0+ (only algorithm)
+- iOS 15.0+
+- tvOS 15.0+
+- macOS 12.0+
+- watchOS 9.0+ (only algorithm)
 
 ---
 
